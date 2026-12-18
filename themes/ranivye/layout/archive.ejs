@@ -1,0 +1,9 @@
+<h1>Archives</h1>
+<ul class="archive-list">
+  <% page.posts.each(post => { %>
+    <li>
+      <time datetime="<%= date_xml(post.date) %>"><%= date(post.date, 'YYYY-MM-DD') %></time>
+      <a href="<%= url_for(post.path) %>"><%= post.title %></a>
+    </li>
+  <% }) %>
+</ul>

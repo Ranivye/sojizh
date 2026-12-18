@@ -1,0 +1,9 @@
+<section class="post-list">
+  <% page.posts.each(post => { %>
+    <article class="post-summary">
+      <h2><a href="<%= url_for(post.path) %>"><%= post.title %></a></h2>
+      <time datetime="<%= date_xml(post.date) %>"><%= date(post.date, config.date_format) %></time>
+      <div class="post-excerpt"><%- post.excerpt || strip_html(post.content).slice(0, 180) %></div>
+    </article>
+  <% }) %>
+</section>

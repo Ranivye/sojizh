@@ -14,10 +14,9 @@ written to `public/`.
 
 ## Publishing
 
-The repository must be named `blog` for its Pages URL to be
-<https://ranivye.github.io/blog/>. GitHub Actions publishes on pushes to `main`
-or when the **Deploy Hexo site to GitHub Pages** workflow is run manually.
-Publishing is skipped until the repository has that name.
+GitHub Actions publishes on pushes to `main` or when the **Deploy Hexo site to
+GitHub Pages** workflow is run manually. The site is published at
+<https://ranivye.github.io/sojizh/>.
 
-The Hexo `root` setting is `/blog/` so assets and links work from the project
+The Hexo `root` setting is `/sojizh/` so assets and links work from the project
 site path.

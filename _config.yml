@@ -8,8 +8,8 @@ language: zh-CN
 timezone: ''
 
 # URL
-url: https://ranivye.github.io/blog/
-root: /blog/
+url: https://ranivye.github.io/sojizh/
+root: /sojizh/
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
